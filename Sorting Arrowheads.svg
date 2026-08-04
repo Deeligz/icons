@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="clip_path_1">
+      <rect width="16" height="16" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_path_1)">
+    <path d="M-9 6L-9 5L-4 0L1 5L1 6L-9 6ZM1 10L1 11L-4 16L-9 11L-9 10L1 10Z" fill="#FFFFFF" transform="translate(12 0)" />
+  </g>
+</svg>
